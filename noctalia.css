@@ -7,25 +7,25 @@
 	--drx-radius-card: 0px !important;
 	--drx-radius-element: 0px !important;
 
-	--drx-border-subtle: 1px solid #446176 !important;
-	--drx-border-highlight: 1px solid #446176 !important;
+	--drx-border-subtle: 1px solid #4f5e75 !important;
+	--drx-border-highlight: 1px solid #4f5e75 !important;
 
 	--drx-shadow-card: none !important;
 	--drx-shadow-card-hover: none !important;
 	--drx-shadow-dropdown: none !important;
 	--drx-shadow-modal: none !important;
 
-	--drx-color-base: #e8edf6 !important;
-	--drx-color-surface: #f7f8fc !important;
-	--drx-color-overlay: #445a6e !important;
-	--drx-color-highlight: #446176 !important;
+	--drx-color-base: #f4f5f6 !important;
+	--drx-color-surface: #ffffff !important;
+	--drx-color-overlay: #4c586e !important;
+	--drx-color-highlight: #4f5e75 !important;
 
-	--drx-color-text: #446176 !important;
-	--drx-color-subtext: #446176 !important;
-	--drx-color-deactivate: #446176 !important;
-	--drx-color-comment: #446176 !important;
-	--drx-color-accent: #446176 !important;
-	--drx-color-focus: #446176 !important;
+	--drx-color-text: #4f5e75 !important;
+	--drx-color-subtext: #4f5e75 !important;
+	--drx-color-deactivate: #4f5e75 !important;
+	--drx-color-comment: #4f5e75 !important;
+	--drx-color-accent: #4f5e75 !important;
+	--drx-color-focus: #4f5e75 !important;
 }
 
 :root[data-theme="noctalia-dark"],
@@ -34,22 +34,22 @@
 	--drx-radius-pill: 0px !important;
 	--drx-radius-card: 0px !important;
 	--drx-radius-element: 0px !important;
-	--drx-border-subtle: 1px solid #4c6c84 !important;
-	--drx-border-highlight: 1px solid #4c6c84 !important;
+	--drx-border-subtle: 1px solid #586982 !important;
+	--drx-border-highlight: 1px solid #586982 !important;
 	--drx-shadow-card: none !important;
 	--drx-shadow-card-hover: none !important;
 	--drx-shadow-dropdown: none !important;
 	--drx-shadow-modal: none !important;
-	--drx-color-base: #141922 !important;
-	--drx-color-surface: #1c222f !important;
-	--drx-color-overlay: #516a82 !important;
-	--drx-color-highlight: #4c6c84 !important;
-	--drx-color-text: #4c6c84 !important;
-	--drx-color-subtext: #4c6c84 !important;
-	--drx-color-deactivate: #4c6c84 !important;
-	--drx-color-comment: #4c6c84 !important;
-	--drx-color-accent: #4c6c84 !important;
-	--drx-color-focus: #4c6c84 !important;
+	--drx-color-base: #141717 !important;
+	--drx-color-surface: #1d2222 !important;
+	--drx-color-overlay: #5a6882 !important;
+	--drx-color-highlight: #586982 !important;
+	--drx-color-text: #586982 !important;
+	--drx-color-subtext: #586982 !important;
+	--drx-color-deactivate: #586982 !important;
+	--drx-color-comment: #586982 !important;
+	--drx-color-accent: #586982 !important;
+	--drx-color-focus: #586982 !important;
 }
 
 :root[data-theme="noctalia-light"],
@@ -58,22 +58,22 @@
 	--drx-radius-pill: 0px !important;
 	--drx-radius-card: 0px !important;
 	--drx-radius-element: 0px !important;
-	--drx-border-subtle: 1px solid #446176 !important;
-	--drx-border-highlight: 1px solid #446176 !important;
+	--drx-border-subtle: 1px solid #4f5e75 !important;
+	--drx-border-highlight: 1px solid #4f5e75 !important;
 	--drx-shadow-card: none !important;
 	--drx-shadow-card-hover: none !important;
 	--drx-shadow-dropdown: none !important;
 	--drx-shadow-modal: none !important;
-	--drx-color-base: #e8edf6 !important;
-	--drx-color-surface: #f7f8fc !important;
-	--drx-color-overlay: #445a6e !important;
-	--drx-color-highlight: #446176 !important;
-	--drx-color-text: #446176 !important;
-	--drx-color-subtext: #446176 !important;
-	--drx-color-deactivate: #446176 !important;
-	--drx-color-comment: #446176 !important;
-	--drx-color-accent: #446176 !important;
-	--drx-color-focus: #446176 !important;
+	--drx-color-base: #f4f5f6 !important;
+	--drx-color-surface: #ffffff !important;
+	--drx-color-overlay: #4c586e !important;
+	--drx-color-highlight: #4f5e75 !important;
+	--drx-color-text: #4f5e75 !important;
+	--drx-color-subtext: #4f5e75 !important;
+	--drx-color-deactivate: #4f5e75 !important;
+	--drx-color-comment: #4f5e75 !important;
+	--drx-color-accent: #4f5e75 !important;
+	--drx-color-focus: #4f5e75 !important;
 }
 
 [data-theme^="noctalia"] .content-card,
@@ -92,12 +92,12 @@
 }
 
 [data-theme^="noctalia"] .content-card {
-	border: 1px solid #446176 !important;
+	border: 1px solid #4f5e75 !important;
 	box-shadow: none !important;
 }
 
 [data-theme^="noctalia"] .content-card:hover {
-	border-color: #446176 !important;
+	border-color: #4f5e75 !important;
 	box-shadow: none !important;
 }
 
@@ -119,37 +119,37 @@
 }
 
 [data-theme^="noctalia"] .homelab-preview-box {
-	border: 1px solid #446176 !important;
+	border: 1px solid #4f5e75 !important;
 	box-shadow: none !important;
 }
 
 [data-theme^="noctalia"] .homelab-preview-box:hover {
-	border-color: #446176 !important;
+	border-color: #4f5e75 !important;
 	box-shadow: none !important;
 }
 
 [data-theme^="noctalia"] .search-field {
 	border-radius: 0 !important;
-	border: 1px solid #446176 !important;
-	background-color: #445a6e !important;
+	border: 1px solid #4f5e75 !important;
+	background-color: #4c586e !important;
 	box-shadow: none !important;
-	color: #446176 !important;
+	color: #4f5e75 !important;
 }
 
 [data-theme^="noctalia"] .search-field:hover,
 [data-theme^="noctalia"] .search-field:focus {
-	border-color: #446176 !important;
-	background-color: #445a6e !important;
+	border-color: #4f5e75 !important;
+	background-color: #4c586e !important;
 	box-shadow: none !important;
 }
 
 [data-theme^="noctalia"] .search-field::placeholder {
-	color: #446176 !important;
+	color: #4f5e75 !important;
 	opacity: 0.65;
 }
 
 [data-theme^="noctalia"] .search-field-icon {
-	color: #446176 !important;
+	color: #4f5e75 !important;
 }
 
 [data-theme^="noctalia"] .greeting-title,
@@ -161,10 +161,10 @@
 [data-theme^="noctalia"] .homelab-service-link svg,
 [data-theme^="noctalia"] .settings-btn,
 [data-theme^="noctalia"] .help-btn {
-	color: #446176 !important;
+	color: #4f5e75 !important;
 }
 
 [data-theme^="noctalia"] .bookmark-list a:hover {
-	color: #446176 !important;
+	color: #4f5e75 !important;
 	text-decoration: underline;
 }
